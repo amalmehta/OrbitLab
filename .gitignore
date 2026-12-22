@@ -3,3 +3,8 @@ web/dist/
 build/
 .DS_Store
 .claude/
+
+# Build notes, kept local
+/CLAUDE.md
+/Orbit Lab.md
+/Shortcuts.md
